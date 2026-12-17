@@ -43,6 +43,13 @@ The website provides information about training programs, skill development, and
 ## Project Type
 
 **Freelance Client Project**
+Repository Notice
+
+This repository is intended solely as a showcase of the ThinkTech Spark website project.
+
+The source code, internal implementation, database structure, configuration files, and other project-related information are private and are not publicly available in this repository.
+
+This repository is maintained for portfolio and demonstration purposes only.
 
 **Website:** https://thinktechspark.com
 
